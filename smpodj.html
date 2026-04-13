@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+<h2>js</h2>
+<p>Click the button to sort the array is ascending order.</p>
+<button onclick="ascending()">Ascending order</button><br><br>
+<button onclick="descending()">descending order</button>
+<p id="result"></p>
+<script>
+    var points = [999994, 999995, 1000000, 9999999, 999998, 999997, 999996];
+    document.getElementById("result").innerHTML = points;
+    function ascending() {
+        points.sort(function(a, b){return a - b});
+        document.getElementById("result").innerHTML = points;
+    }
+    function descending() {
+        points.sort(function(a, b){return b - a});
+        document.getElementById("result").innerHTML = points;
+
+    }
+</script>
+
+</body>
+</html>
